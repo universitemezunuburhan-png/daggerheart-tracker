@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daggerheart Düşman Takipçisi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Daggerheart Düşman Takipçisi</h1>
+
+        <div class="form-container">
+            <h2>Yeni Düşman Ekle</h2>
+            <form id="add-enemy-form">
+                <input type="text" id="enemy-name" placeholder="Düşman Adı" required>
+                <input type="number" id="enemy-hp" placeholder="Can Puanı (HP)" required>
+                <input type="number" id="enemy-stress" placeholder="Stres Puanı" required>
+                <select id="enemy-range" required>
+                    <option value="" disabled selected>Menzil Seçin</option>
+                    <option value="Melee">Melee</option>
+                    <option value="Very Close">Very Close</option>
+                    <option value="Close">Close</option>
+                    <option value="Far">Far</option>
+                    <option value="Very Far">Very Far</option>
+                </select>
+                <input type="text" id="enemy-damage" placeholder="Hasar (örn: 3d6+2)" required>
+                <button type="submit">Ekle</button>
+            </form>
+        </div>
+
+        <div id="enemy-list-container">
+            <h2>Aktif Düşmanlar</h2>
+            <div id="enemy-list">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
